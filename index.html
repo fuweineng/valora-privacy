@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valora 隐私政策</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+           max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.75; color: #2C3E50; background: #F4F7F9; }
+    main { background: #fff; padding: 32px 36px; border-radius: 24px; box-shadow: 0 10px 30px rgba(44,62,80,0.06); }
+    h1 { font-size: 28px; margin-top: 0; color: #2C3E50; }
+    h2 { font-size: 19px; margin-top: 28px; border-bottom: 1px solid #E8EEF2; padding-bottom: 8px; }
+    p, li { font-size: 15px; }
+    ul { padding-left: 22px; }
+    .meta { color: #6B7C8C; font-size: 13px; }
+    code { background: #F4F7F9; padding: 2px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Valora 隐私政策</h1>
+  <p class="meta">生效日期：2026 年 12 月 30 日 · 版本：1.0</p>
+
+  <p>Valora（ Bundle ID：<code>com.valora.app</code>，应用内提供「价值几何 / 时光几何」两种模式）是一款个人物品价值与回忆记录工具。我们尊重并保护你的隐私：所有物品资料与照片默认<strong>仅保存在你的设备本地</strong>，我们不会收集、上传或出售你的个人数据，也无需注册账号。</p>
+
+  <h2>一、我们处理的数据</h2>
+  <ul>
+    <li><strong>本地物品数据</strong>：物品名称、估值与价值历史、分类、故事与情感标记、购入日期、最后触碰时间、标记位置与经纬度等，通过 Apple SwiftData 保存在设备本地。</li>
+    <li><strong>照片</strong>：你拍摄或从相册选取的物品原图、去背处理后的图片及缩略图，仅保存在设备本地；去背景由设备端 Vision Framework 离线完成，照片不会上传到我们的服务器。</li>
+    <li><strong>应用设置</strong>：主题、默认货币、应用锁密码（存于 iOS Keychain）、应用模式等偏好设置保存在设备本地。</li>
+  </ul>
+
+  <h2>二、设备权限的使用说明</h2>
+  <ul>
+    <li><strong>相机（NSCameraUsageDescription）</strong>：仅在你在「魔法添加」中拍照记录物品时使用。</li>
+    <li><strong>相册读取 / 写入（NSPhotoLibraryUsageDescription / NSPhotoLibraryAddUsageDescription）</strong>：仅在你从相册选取物品照片或将结果保存到相册时使用。</li>
+    <li><strong>位置（NSLocationWhenInUseUsageDescription）</strong>：仅在你选择记录物品拍摄地点时，获取当前位置并做离线逆地理编码为可读地名；我们不会在后台持续追踪位置。</li>
+    <li><strong>Face ID（NSFaceIDUsageDescription）</strong>：仅在你主动开启应用锁后，用于解锁本应用；生物识别信息由 iOS 系统管理，我们无法获取。</li>
+  </ul>
+  <p>上述权限均在你实际使用相关功能时按需请求，你可以随时在 iOS「设置 → 隐私与安全性」中更改或撤销。</p>
+
+  <h2>三、网络访问与第三方服务</h2>
+  <p>为提供汇率换算功能，应用会向以下公开汇率服务发起 HTTPS 请求，请求内容仅包含所需货币代码（如 CNY、USD），<strong>不包含任何个人资料、照片或物品信息</strong>：</p>
+  <ul>
+    <li><code>api.frankfurter.dev</code>、<code>open.er-api.com</code>、<code>api.exchangerate-api.com</code>（法币汇率）</li>
+    <li><code>api.coingecko.com</code>、<code>api.binance.com</code>、<code>api.gateio.ws</code>（可选加密货币汇率）</li>
+  </ul>
+  <p>汇率结果会在本地缓存以减少网络请求。我们不接入任何广告、 analytics 或用户行为追踪 SDK，不使用 IDFA。应用未启用 iCloud / CloudKit 同步，数据不会同步到 iCloud。</p>
+
+  <h2>四、数据导出与删除</h2>
+  <ul>
+    <li>在「设置」中可将全部物品数据与照片导出为本地文件，供自行备份。</li>
+    <li>删除物品会先放入「遗忘的角落」，30 天后自动永久删除；也可在设置中清除全部本地数据。</li>
+    <li>卸载应用将删除本应用在设备上保存的全部数据。</li>
+  </ul>
+
+  <h2>五、儿童隐私</h2>
+  <p>本应用不面向 13 岁以下儿童，也不会有意收集儿童个人信息。</p>
+
+  <h2>六、政策更新与联系</h2>
+  <p>若未来版本改变数据处理方式，我们会更新本政策并在应用内提示。如有隐私相关问题或数据删除请求，请联系：<strong>apple@unknow.one</strong>。</p>
+</main>
+</body>
+</html>
